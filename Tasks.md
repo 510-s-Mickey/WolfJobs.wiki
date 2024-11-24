@@ -46,9 +46,9 @@ Here is the project 3 of csc-510-NCSU
 # Code/Features
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1.  Statistical analysis for inputting a line of numbers by users| ✅ | Tingxiang Ji |
-| 2.  Change the background color for color blind users| ✅ | Hui Sun|
-| 3.  Health index| ✅ | Zhichao Hou|
+| 1. Email Service | ✅ |  |
+| 2. Interview Appointment Scheduling | ✅ | |
+| 3. Database Security and Hashing | ✅ | |
 
 
 
