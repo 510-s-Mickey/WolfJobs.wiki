@@ -46,9 +46,9 @@ Here is the project 3 of csc-510-NCSU
 # Code/Features
 | Tasks Name | Complete Status |Owner|
 | :--- | :---: |---: |
-| 1. Email Service | ❌ |  |
-| 2. Interview Appointment Scheduling | ❌ | |
-| 3. Database Security and Hashing | ❌ | |
+| 1. Email Service | ✅ | Hui Sun  |
+| 2. Introduce video | ✅ | Tingxiang Ji|
+| 3. Database Security and Hashing | ✅ | Zhichao Hou |
 
 
 
